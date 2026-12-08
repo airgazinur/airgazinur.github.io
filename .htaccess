@@ -1,0 +1,10 @@
+# Постоянные редиректы со старых адресов WordPress. Для nginx см. docs/SEO-КАРТА.md
+RewriteEngine On
+RewriteRule ^proekty-domov-iz-blokov/proekt-dvuhetazhnogo-doma-iz-bloka/?$ /proekty/m-145/ [R=301,L]
+RewriteRule ^proekty-domov-iz-blokov/proekt-dvuhetazhnogo-doma-iz-kirpicha/?$ /proekty/m-145/ [R=301,L]
+RewriteRule ^proekty-domov-iz-blokov/proekt-doma-iz-keramzitobetonnyh-blokov/?$ /proekty-domov-iz-blokov/ [R=301,L]
+RewriteRule ^proekty-domov-iz-blokov/proekt-doma-iz-arbolitovyh-blokov-s-mansardoj/?$ /proekty-domov-iz-blokov/ [R=301,L]
+RewriteRule ^proekty-domov-iz-blokov/dom-iz-bloka-8-na-8/?$ /proekty/m-100/ [R=301,L]
+RewriteRule ^stroitelstvo-iz-blokov-pod-klyuch/?$ /stroitelstvo-domov-iz-blokov-pod-klyuch/ [R=301,L]
+RewriteRule ^stroitelstvo-iz-gazobloka-pod-klyuch/?$ /stroitelstvo-domov-iz-blokov-pod-klyuch/ [R=301,L]
+RewriteRule ^stroitelstvo-domov-iz-gazobloka-pod-klyuch/?$ /stroitelstvo-domov-iz-blokov-pod-klyuch/ [R=301,L]
