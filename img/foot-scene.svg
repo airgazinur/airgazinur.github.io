@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice">
+  <!-- Сцена из старого знака компании: солнце, синие горы, белый дом, зелёные холмы.
+       Небо сверху белое, чтобы футер с текстом на белом плавно уходил в картинку. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".3" stop-color="#f3f9fd"/>
+      <stop offset=".75" stop-color="#cfe7f8"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".3" stop-color="#b9dbf3"/>
+      <stop offset=".8" stop-color="#e3f1fb"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".45" stop-color="#6fb2e4"/>
+      <stop offset=".85" stop-color="#b6dbf4"/>
+    </linearGradient>
+    <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".6" stop-color="#2f80c8"/>
+      <stop offset=".9" stop-color="#6fb4e8"/>
+    </linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".75" stop-color="#9ccf55"/>
+      <stop offset="1" stop-color="#7dbb44"/>
+    </linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".85" stop-color="#6cb23f"/>
+      <stop offset="1" stop-color="#4f9632"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#ffd84a" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffd84a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="640" fill="url(#sky)"/>
+
+  <!-- Солнце с лучами -->
+  <g transform="translate(1010 160)">
+    <circle r="150" fill="url(#halo)"/>
+    <g stroke="#ffc928" stroke-linecap="round" stroke-width="5">
+      <line y1="-64" y2="-108"/><line y1="-64" y2="-92" transform="rotate(15)"/><line y1="-64" y2="-108" transform="rotate(30)"/>
+      <line y1="-64" y2="-92" transform="rotate(45)"/><line y1="-64" y2="-108" transform="rotate(60)"/><line y1="-64" y2="-92" transform="rotate(75)"/>
+      <line y1="-64" y2="-108" transform="rotate(90)"/><line y1="-64" y2="-92" transform="rotate(105)"/><line y1="-64" y2="-108" transform="rotate(120)"/>
+      <line y1="-64" y2="-92" transform="rotate(135)"/><line y1="-64" y2="-108" transform="rotate(150)"/><line y1="-64" y2="-92" transform="rotate(165)"/>
+      <line y1="-64" y2="-108" transform="rotate(180)"/><line y1="-64" y2="-92" transform="rotate(195)"/><line y1="-64" y2="-108" transform="rotate(210)"/>
+      <line y1="-64" y2="-92" transform="rotate(225)"/><line y1="-64" y2="-108" transform="rotate(240)"/><line y1="-64" y2="-92" transform="rotate(255)"/>
+      <line y1="-64" y2="-108" transform="rotate(270)"/><line y1="-64" y2="-92" transform="rotate(285)"/><line y1="-64" y2="-108" transform="rotate(300)"/>
+      <line y1="-64" y2="-92" transform="rotate(315)"/><line y1="-64" y2="-108" transform="rotate(330)"/><line y1="-64" y2="-92" transform="rotate(345)"/>
+    </g>
+    <circle r="48" fill="#ffc928"/>
+  </g>
+
+  <!-- Горы: дальние светлые, ближние насыщенные -->
+  <path fill="url(#m1)" stroke="url(#m1)" stroke-width="16" stroke-linejoin="round" d="M-20 330 L110 272 L220 318 L360 236 L480 300 L610 250 L730 306 L870 218 L990 290 L1110 246 L1240 300 L1390 226 L1500 282 L1620 246 V640 H-20Z"/>
+  <path fill="url(#m2)" stroke="url(#m2)" stroke-width="16" stroke-linejoin="round" d="M-20 404 L140 326 L260 384 L420 292 L560 372 L700 318 L820 380 L990 296 L1130 372 L1270 318 L1430 392 L1620 330 V640 H-20Z"/>
+  <path fill="url(#m3)" stroke="url(#m3)" stroke-width="16" stroke-linejoin="round" d="M-20 470 L180 392 L330 448 L500 368 L650 444 L780 402 L930 458 L1080 386 L1230 452 L1380 398 L1520 456 L1620 420 V640 H-20Z"/>
+
+  <!-- Дальний холм и белый дом на нём -->
+  <path fill="url(#h1)" d="M-20 520 C260 476 520 498 760 500 C1040 502 1300 470 1620 488 V640 H-20Z"/>
+  <ellipse cx="770" cy="504" rx="210" ry="9" fill="#5f9e33" opacity=".35"/>
+  <g>
+    <path fill="#fff" d="M590 504 V440 L680 368 L770 440 V504Z"/>
+    <path fill="#eef4f9" d="M680 368 L770 440 V504 L756 504 V446Z" opacity=".9"/>
+    <path fill="#fff" d="M770 504 V452 L960 446 V504Z"/>
+    <path fill="#e4eef6" d="M770 452 L960 446 L960 452 L770 458Z"/>
+  </g>
+
+  <!-- Ближний холм -->
+  <path fill="url(#h2)" d="M-20 584 C380 540 760 566 1080 552 C1320 542 1480 556 1620 548 V640 H-20Z"/>
+</svg>
